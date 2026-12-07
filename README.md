@@ -242,16 +242,17 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=codertoji-spec&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0B14&title_color=A78BFA&icon_color=FACC15&text_color=E2E8F0&count_private=false" alt="codertoji-spec GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codertoji-spec&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D0B14&title_color=A78BFA&text_color=E2E8F0" alt="codertoji-spec Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=codertoji-spec&theme=tokyonight" width="100%" alt="codertoji-spec GitHub Profile Summary & Contribution Chart" />
+
+<br />
+
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=codertoji-spec&theme=tokyonight" alt="codertoji-spec GitHub Stats" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=codertoji-spec&theme=tokyonight" alt="codertoji-spec Repos per Language" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=codertoji-spec&theme=tokyonight" alt="codertoji-spec Most Commit Language" />
 
 <br />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=codertoji-spec&theme=tokyonight&hide_border=true&background=0D0B14&ring=7C3AED&fire=FACC15&currStreakLabel=A78BFA" alt="codertoji-spec Contribution Streak" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codertoji-spec&bg_color=0D0B14&color=A78BFA&line=7C3AED&point=FACC15&area=true&hide_border=true&custom_title=Contribution%20Activity%20%E2%80%94%20260%2B%20Commits%20Across%2013%20Repos" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
